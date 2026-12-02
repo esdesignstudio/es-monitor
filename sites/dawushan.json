@@ -1,0 +1,17 @@
+{
+  "name": "大武山牧場官網",
+  "site_url": "https://www.dawushan.com.tw",
+  "site_host": "www.dawushan.com.tw",
+  "server_label": "Vultr 64.176.47.210",
+  "wp_container": "eggfarm_wordpress",
+  "wp_path": "/root/2024-eggfarm/wordpress",
+  "file_skip": ["wp-content/cache", "wp-content/upgrade"],
+  "nginx_log_dir": "/var/log/nginx",
+  "login_path": "/wp-es-login",
+  "sitemap_path": "/sitemap.xml",
+  "forbidden_post_types": ["post"],
+  "daily_growth_alert": 15,
+  "trusted_ips": ["220.135.109.247", "114.34.172.16"],
+  "disk_alert_pct": 97,
+  "weekly_report_weekday": 0
+}
